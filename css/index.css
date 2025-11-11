@@ -1,0 +1,639 @@
+body { 
+    background-color: #0d0d0d !important; 
+    color: #f8f9fa; 
+    font-family:'Chakra Petch',sans-serif; 
+}
+div img{
+    width: 100%;
+}
+
+.text{
+    color: #ccff00;
+}
+p{
+    color:rgb(179, 177, 177);
+    font-weight: bold;
+}
+.naving{
+        display: flex;
+        flex-direction: row;
+        padding-left: 0;
+        margin-bottom: 0;
+        list-style: none;
+        
+}
+.effect{
+    position: relative;
+    background-color:#ccff00;
+    display: inline-block;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: black;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 6px;
+    overflow: hidden;
+    text-decoration: none;
+}
+.effect::before{
+    content: "";
+    background: linear-gradient(90deg, #0000, #fff6, #0000);
+    width: 100%;
+    height: 100%;
+    transition: left .6s;
+    position: absolute;
+    top: 0;
+    left: -100%;
+    -webkit-transition: left .6s;
+    -moz-transition: left .6s;
+    -ms-transition: left .6s;
+    -o-transition: left .6s;
+}
+.effect:hover::before{
+    left: 100%;
+    transition: all 0.5;
+    -webkit-transition: all 0.5;
+    -moz-transition: all 0.5;
+    -ms-transition: all 0.5;
+    -o-transition: all 0.5;
+}
+.effect:hover{
+    background-image:linear-gradient(#00000042,#00000042);
+}
+.effecting{
+    position: relative;
+    border: 2px solid #ccff00;
+    display: inline-block;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #ccff00;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 6px;
+    overflow: hidden;
+    text-decoration: none;
+}
+.effecting:hover{
+    background-color:#ccff00;
+    color: #000;
+}
+.effecting:hover::before{
+    left: 100%;
+    transition: left 0.6s;
+    -webkit-transition: left 0.6s;
+    -moz-transition: left 0.6s;
+    -ms-transition: left 0.6s;
+    -o-transition: left 0.6s;
+}
+.effecting::before{
+    content: "";
+    background: linear-gradient(90deg, #0000, #fff6, #0000);
+    width: 100%;
+    height: 100%;
+    transition: left 0.6s;
+    position: absolute;
+    top: 0;
+    left: -100%;
+    -webkit-transition: left 0.6s;
+    -moz-transition: left 0.6s;
+    -ms-transition: left 0.6s;
+    -o-transition: left 0.6s;
+}
+.hidden{
+    border: none;
+}
+.game1{
+    margin-left: 20px;
+}
+.game2{
+    margin-left: 20px;
+}
+.game3{
+    margin-left: 20px;
+}
+.game4{
+    margin-left: 20px;
+}
+.nav-item{
+        display: flex;
+        flex-direction: row;
+        padding-left: 0;
+        margin-bottom: 0;
+        list-style: none;
+}
+.nav-item:hover{
+    color: #ccff00 ;
+}
+
+#hero {
+    background-image: url('../images/hero-bg.jpg');
+    background-size: cover;
+    position: relative;
+    background-position: center;
+    background-attachment: fixed;
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    background-color: #0d0d0d;
+}
+#hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* لون التعتيم (أسود) مع شفافية 80% مثلاً */
+    background-color: rgba(0, 0, 0, 0.8); /* 0.8 يعني شفافية 80% (مخفية) */
+    z-index: 1; /* يجب أن تكون الطبقة فوق الخلفية وخلف المحتوى */
+}
+.container{
+    position: relative;
+    z-index: 10;
+}
+/* تنسيق التوهج حول صورة إعداد الألعاب */
+.custom-glow {
+    border: 5px solid #198754;
+    /*لونأخضر*/box-shadow: 0 0 30px rgba(25, 135, 84, 0.8), 0 0 60px rgba(255, 193, 7, 0.4);
+    /*توهجأخضروأصفر*/transform: perspective(1000px) rotateY(-5deg);
+    -webkit-transform: perspective(1000px) rotateY(-5deg);
+    -moz-transform: perspective(1000px) rotateY(-5deg);
+    -ms-transform: perspective(1000px) rotateY(-5deg);
+    -o-transform: perspective(1000px) rotateY(-5deg);
+}
+
+/* تنسيق مربع اللاعبين النشطين */
+.active-players-box {
+    border: 2px solid #ffc107;
+    box-shadow: 0 0 15px rgba(255, 193, 7, 0.8);
+}
+
+/* تنسيق بطاقات What We Do */
+.custom-card-hover {
+    transition: all 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.custom-card-hover:hover {
+    background-color: #1a1a1a !important;
+    border-color: #198754;
+    box-shadow: 0 0 20px rgba(25, 135, 84, 0.5);
+    transform: translateY(-5px);
+    -webkit-transform: translateY(-5px);
+    -moz-transform: translateY(-5px);
+    -ms-transform: translateY(-5px);
+    -o-transform: translateY(-5px);
+}
+
+/* تنسيق البطاقة المتوهجة (مثل Console Game Design) */
+.custom-card-glow {
+    background: linear-gradient(135deg, #ccff00, #ffc107); /* تدرج أخضر/أصفر */
+    color: #000;
+    font-weight: bold;
+    border: none;
+    box-shadow: 0 0 25px rgba(204, 255, 0, 0.8);
+}
+
+/* تنسيق قسم معلومات التواصل */
+.custom-contact-info {
+    display: flex;
+    align-items: center;
+    background-color: #1a1a1a;
+    border-left: 5px solid #ffc107;
+    border-radius: 8px;
+}
+
+/* تنسيق مربع الانضمام للمجتمع في صفحة التواصل */
+.custom-join-community {
+    background-color: #ccff00; /* خلفية نيون فاتحة */
+    border-radius: 8px;
+}
+.custom-join-community p, .custom-join-community h4 {
+    color: #000;
+}
+.custom-join-community .social-icons a {
+    color: #000 !important;
+}
+
+/* تنسيق صناديق النموذج */
+.custom-form-box {
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    border: 1px solid #198754;
+}
+
+/* تنسيق فريقنا (لجعل الصور بالأبيض والأسود) */
+.custom-team-card img {
+    filter: grayscale(100%);
+    transition: filter 0.3s;
+    border: 3px solid transparent;
+    -webkit-filter: grayscale(100%);
+    -webkit-transition: filter 0.3s;
+    -moz-transition: filter 0.3s;
+    -ms-transition: filter 0.3s;
+    -o-transition: filter 0.3s;
+}
+.custom-team-card:hover img {
+    filter: grayscale(0%);
+    border-color: #198754;
+    -webkit-filter: grayscale(0%);
+}
+
+
+/* style.css */
+
+/* تنسيق عام لبطاقات الألعاب (بدون تأثير مبدئيًا) */
+.custom-game-card {
+    display: block;
+    /*لجعلعنصرaيعملكبطاقة*/border-radius: 15px;
+    overflow: hidden;
+    /*إطارمبدئيشفافأوخفيف*/border: 3px solid transparent;
+    transition: all 0.3s ease-in-out;
+    /*حركةسلسة*/position: relative;
+    text-decoration: none;
+    /*إزالةخطوطالروابط*/color: #fff;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+}
+
+/* التنسيق الذي تريده (التوهج والإطار الأصفر/الأخضر) عند مرور المؤشر أو التركيز */
+.custom-game-card:hover,
+.custom-game-card:focus {
+    /* تطبيق التوهج والإطار الأصفر/الأخضر الفاتح */
+    border-color: #ccff00 !important; /* إطار نيون أخضر فاتح */
+    box-shadow: 0 0 20px rgba(204, 255, 0, 0.5), 0 0 10px rgba(255, 255, 255, 0.2);
+    transform: scale(1.02); /* تكبير بسيط */
+}
+
+.custom-heading-underline {
+    /* الخط الأصفر فوق العنوان */
+    position: relative;
+    display: inline-block;
+}
+.custom-heading-underline::before,
+.custom-heading-underline::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 50px; /* طول الخط */
+    height: 2px;
+    background-color: #ccff00;
+}
+.custom-heading-underline::before {
+    right: 100%;
+    margin-right: 15px;
+}
+.custom-heading-underline::after {
+    left: 100%;
+    margin-left: 15px;
+}
+
+.custom-game-card {
+    display: block;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 3px solid transparent;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    text-decoration: none;
+    color: #fff;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+}
+.custom-game-card:hover,
+.custom-game-card:focus {
+    border-color: #ccff00 !important; 
+    box-shadow: 0 0 20px rgba(204, 255, 0, 0.5), 0 0 10px rgba(255, 255, 255, 0.2);
+    transform: scale(1.03); 
+}
+.custom-badge-neon {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    border: 1px solid #ccff00;
+    color: #ccff00 !important;
+    font-weight: bold;
+    font-size: 0.75rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 5px;
+    display: inline-block;
+}
+.custom-nav-btn {
+    background: linear-gradient( to left,#ccff00,black);
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+    color: #ccff00 !important;
+    border-color: #ccff00 !important;
+    background-color: #1a1a1a;
+    transition: background-color 0.3s;
+    -webkit-transition: background-color 0.3s;
+    -moz-transition: background-color 0.3s;
+    -ms-transition: background-color 0.3s;
+    -o-transition: background-color 0.3s;
+}
+.custom-nav-btn:hover {
+    background-color: #ccff00 !important;
+    color: #000 !important;
+}
+
+/* style.css */
+
+/* ---------------------------------- */
+/* 4. قسم أحدث الألعاب (Our Latest Games) - تعديل الأسهم */
+/* ---------------------------------- */
+
+.custom-nav-btn {
+    width: 60px;
+    /*زيادةالحجمقليلاً*/height: 60px;
+    font-size: 1.5rem;
+    /*تكبيرالأيقونة*/border-radius: 50% !important;
+    /*التأكدمنأنهادائريةبالكامل*//*تطبيقالتدرجاللونيعلىالخلفيةوالإطارليعطيتأثيرالتوهج*/background: linear-gradient(45deg, #ccff00 0%, #198754 100%);
+border: 3px solid #ccff00;
+    /*إطارنيونحولالدائرة*/color: #000 !important;
+    /*لونالسهمنفسهأسود*/box-shadow: 0 0 10px rgba(204, 255, 0, 0.7);
+    /*توهجحولالزر*/transition: all 0.3s ease-in-out;
+    /*لإزالةخلفيةBootstrapالأصليةعندالنقر*/--bs-btn-bg: transparent;
+    --bs-btn-border-color: transparent;
+    --bs-btn-color: #000;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+}
+.carded{
+    border-radius: 8px;
+    height: 43vh;
+    transform:translatex(5px);
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+    -webkit-transform:translatex(5px);
+    -moz-transform:translatex(5px);
+    -ms-transform:translatex(5px);
+    -o-transform:translatex(5px);
+    -webkit-transition: all 0.5;
+    -moz-transition: all 0.5;
+    -ms-transition: all 0.5;
+    -o-transition: all 0.5;
+}
+.carded:hover{
+    border-top:2px solid #ccff00;
+    border-bottom:2px solid #ccff00;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+}
+/* تأثير عند مرور المؤشر (Hover) */
+.custom-nav-btn:hover {
+    /* عكس التدرج أو جعله أكثر إشراقاً عند التفاعل */
+    background: linear-gradient(45deg, #e6ff33, #33ff99); 
+    box-shadow: 0 0 20px rgba(204, 255, 0, 1.0); /* توهج أقوى */
+    transform: scale(1.05);
+}
+.custom-nav-btn:hover::after {
+    content: "";
+    /* عكس التدرج أو جعله أكثر إشراقاً عند التفاعل */
+    background: linear-gradient(45deg, #e6ff33, #33ff99); 
+    box-shadow: 0 0 20px rgba(204, 255, 0, 1.0); /* توهج أقوى */
+    transform: scale(1.05);
+}
+
+
+.app-background {
+    background: linear-gradient(to bottom, #1a1a1a 25%, rgba(204, 255, 0, 1.0)50% ,#1a1a1a 75%); /* خلفية متدرجة خفيفة */
+    min-height: 100vh; /* لتغطية كامل الشاشة */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* لوسطنة المحتوى */
+}
+
+.top-border {
+    width: 50%;
+    height: 10px; /* ارتفاع الخط العلوي */
+    background:linear-gradient(to right, rgba(0,0,0,0.8) 0%,#ccff00, rgba(0,0,0,0.8)); /* تدرج الألوان للحد العلوي */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); /* ظل خفيف */
+    position: relative;
+    z-index: 1;
+}
+
+.bottom-gradient-fade {
+    margin-top: 50px;
+    width: 100%;
+    height: 100px; /* ارتفاع منطقة التلاشي السفلية */
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%); /* تلاشي من الأسفل للشفافية */
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 5;
+}
+/* الحركة إلى اليسار (للصف العلوي) */
+@keyframes scrollLeft {
+    /* 0% (البداية): يكون الصف في مكانه الأصلي */
+    0% { transform: translateX(0) rotateX(10deg) translateY(-20px); }
+    /* 100% (النهاية): يتحرك الصف بمقدار 50% من عرضه (نصف المحتوى المكرر) */
+    100% { transform: translateX(-50%) rotateX(10deg) translateY(-20px); }
+}
+
+/* الحركة إلى اليمين (للصف السفلي) */
+@keyframes scrollRight {
+    /* 0% (البداية): يكون الصف في مكانه الأصلي */
+    0% { transform: translateX(0) rotateX(-10deg) translateY(20px); }
+    /* 100% (النهاية): يتحرك الصف بمقدار 50% من عرضه (نصف المحتوى المكرر) */
+    100% { transform: translateX(-50%) rotateX(-10deg) translateY(20px); -webkit-transform: translateX(50%) rotateX(-10deg) translateY(20px); -moz-transform: translateX(-50%) rotateX(-10deg) translateY(20px); -ms-transform: translateX(-50%) rotateX(-10deg) translateY(20px); -o-transform: translateX(-50%) rotateX(-10deg) translateY(20px); }
+}
+.logo-carousel-section {
+    width: 100%;
+    max-width: 1200px; /* عرض أقصى للقسم */
+    padding: 50px 0; /* مسافة داخلية علوية وسفلية */
+    position: relative;
+    overflow: hidden; /* لإخفاء أي جزء من اللوجوهات يخرج عن نطاق الكاروسيل */
+    perspective: 1000px; /* لإنشاء تأثير ثلاثي الأبعاد */
+}
+/* تعديلات على اللوجوهات والصفوف */
+.logo-row {
+    display: flex;
+    /* تأكد من أن عرض الصف يغطي كل اللوجوهات المكررة */
+    width: max-content; 
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    transform-style: preserve-3d;
+    white-space: nowrap; /* مهم جداً لمنع نزول اللوجوهات لسطر جديد */
+}
+
+/* تطبيق الحركة على الصف العلوي */
+.top-row {
+    animation: scrollLeft 30s linear infinite;
+    /*إعداداتالميلانالبصرية*/transform: rotateX(10deg) translateY(-20px);
+    -webkit-animation: scrollLeft 30s linear infinite;
+}
+
+/* تطبيق الحركة على الصف السفلي */
+.bottom-row {
+    animation: scrollRight 30s linear infinite;
+    /*إعداداتالميلانالبصرية*/transform: rotateX(-10deg) translateY(20px);
+    -webkit-animation: scrollRight 30s linear infinite;
+}
+
+/* إيقاف الحركة عند تحريك الماوس فوق المنطقة */
+.logo-carousel-section:hover .top-row,
+.logo-carousel-section:hover .bottom-row {
+    animation-play-state:running;
+}
+
+.logo-carousel-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* مسافة بين الصفوف */
+    position: relative;
+    /* لجعل اللوجوهات تظهر في المنتصف بشكل تقريبي */
+    width: fit-content; 
+    margin: 0 auto; 
+}
+
+.logo-row {
+    display: flex;
+    gap: 30px; /* المسافة بين كل لوجو والآخر */
+    align-items: center;
+    justify-content: center;
+    transform-style: preserve-3d; /* مهم للحركات ثلاثية الأبعاد */
+}
+
+.logo-item {
+    width: 120px;
+    height: 120px;
+    background-color: #333;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    background-image:;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.3s ease-in-out;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+
+/* أمثلة لتغيير بعض اللوجوهات بألوان مختلفة لتشبه الصورة */
+/* .top-row .logo-item:nth-child(1) { background-image: url('https://via.placeholder.com/120x120/7D26C6/FFFFFF?text=EMPIRE'); }
+.top-row .logo-item:nth-child(2) { background-image: url('https://via.placeholder.com/120x120/1A2A4C/FFFFFF?text=IPSUME'); }
+.top-row .logo-item:nth-child(3) { background-image: url('https://via.placeholder.com/120x120/3A6F9E/FFFFFF?text=ANIME'); }
+.top-row .logo-item:nth-child(4) { background-image: url('https://via.placeholder.com/120x120/004C66/FFFFFF?text=POISONOUS'); }
+.top-row .logo-item:nth-child(5) { background-image: url('https://via.placeholder.com/120x120/003C59/FFFFFF?text=VOLTEM'); }
+.top-row .logo-item:nth-child(6) { background-image: url('https://via.placeholder.com/120x120/002B40/FFFFFF?text=DOLORE'); }
+
+.bottom-row .logo-item:nth-child(1) { background-image: url('https://via.placeholder.com/120x120/9D4CD1/FFFFFF?text=EMPIRE'); }
+.bottom-row .logo-item:nth-child(2) { background-image: url('https://via.placeholder.com/120x120/2A3A5C/FFFFFF?text=IPSUME'); }
+.bottom-row .logo-item:nth-child(3) { background-image: url('https://via.placeholder.com/120x120/4A7FBE/FFFFFF?text=ANIME'); }
+.bottom-row .logo-item:nth-child(4) { background-image: url('https://via.placeholder.com/120x120/105C76/FFFFFF?text=POISONOUS'); }
+.bottom-row .logo-item:nth-child(5) { background-image: url('https://via.placeholder.com/120x120/104C69/FFFFFF?text=VOLTEM'); }
+.bottom-row .logo-item:nth-child(6) { background-image: url('https://via.placeholder.com/120x120/103B50/FFFFFF?text=DOLORE'); } */
+
+/* تأثير الانحناء أو الميلان */
+.top-row {
+    transform: rotateX(10deg) translateY(-20px); /* يميل الصف العلوي للأمام وللأعلى قليلاً */
+}
+
+.bottom-row {
+    transform: rotateX(-10deg) translateY(20px); /* يميل الصف السفلي للخلف وللأسفل قليلاً */
+}
+
+/* تأثير تحوم الماوس */
+.logo-item:hover {
+    transform: scale(1.05) translateY(-5px); /* تكبير خفيف ورفع للأعلى */
+}
+
+.team-section{
+    padding: 60px 0;
+}
+.team-section h2{
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+.team-section p{
+    color: #9ba0a8;
+    margin-bottom: 40px;
+}
+.team-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    justify-items: center;
+    padding: 0 20px;
+}
+.team-member{
+    position: relative;
+    width: 280px;
+    height: 340px;
+    overflow: hidden;
+    border-radius: 12px;
+    cursor: pointer;
+    -webkit-border-radius: 12px;
+    -moz-border-radius: 12px;
+    -ms-border-radius: 12px;
+    -o-border-radius: 12px;
+
+}
+.team-member img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.overlay{
+    transition: transform 0.5s ease-in-out ;
+    transform: translateY(0);
+    background: rgba(0,0,0,0.7);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+    -webkit-transition: transform 0.5s ease-in-out ;
+    -moz-transition: transform 0.5s ease-in-out ;
+    -ms-transition: transform 0.5s ease-in-out ;
+    -o-transition: transform 0.5s ease-in-out ;
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+}
+.overlay p{
+    color: #ccc;
+    font-size: 0.9em;
+}
+.overlay h3{
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+.team-member:hover{
+
+    transform: translateY(100%);
+    -webkit-transform: translateY(100%);
+    -moz-transform: translateY(100%);
+    -ms-transform: translateY(100%);
+    -o-transform: translateY(100%);
+}
